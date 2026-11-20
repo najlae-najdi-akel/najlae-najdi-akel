@@ -40,6 +40,10 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloud Composer](https://img.shields.io/badge/Cloud_Composer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloud Storage](https://img.shields.io/badge/Cloud_Storage-AECBFA?style=flat-square&logo=googlecloud&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 
 > 📈 This list grows as I learn.
 
@@ -52,6 +56,7 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 | 📦 [BIM Sales & Returns Pipeline](https://github.com/najlae-najdi-akel/BIM-Sales-Pipeline) | Automated pipelines processing daily CSV files from 3 branches: validation, auto-fix of malformed headers, aggregation, archiving, logging, and a web viewer for the report | Bash, sed, awk, Docker, nginx |
 | 🛍️ [Retail Data Analytics](https://github.com/najlae-najdi-akel/Retail-data-analytics) | Analysis of 540K+ online retail transactions: data quality diagnosis, documented cleaning rules, and revenue, product, customer and country analysis with visualizations | Python, Pandas, Matplotlib |
 | 🚗 [InDrive Rides Pipeline](https://github.com/najlae-najdi-akel/indrive-pipeline) | Ride-hailing data pipeline: batch and streaming sources through raw, staging and mart layers, orchestrated with Airflow in Docker | Airflow, PostgreSQL, SQL, Docker |
+| 🌍 [World Bank Data Pipeline](YOUR_GITHUB_REPO_LINK) | Automated ingestion pipeline fetching economic and social indicators from the World Bank API, storing raw data in Cloud Storage and loading it into BigQuery, orchestrated with Airflow on Cloud Composer | Python, Airflow, GCP, Cloud Composer, Cloud Storage, BigQuery |
 
 *More projects coming as I progress.*
 
