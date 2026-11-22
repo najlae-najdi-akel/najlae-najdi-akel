@@ -2,7 +2,7 @@
 <h3 align="center">Data Engineering student · Building data pipelines</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/najlaenajdiakel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/</a>
+  <a href="https://www.linkedin.com/in/najlaenajdiakel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:najlae.najdiakel@etu.uae.ac.ma"><img src="https://img.shields.io/badge/Email-Contact Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Location-Tangier, Morocco-00B388?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
@@ -31,6 +31,12 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 
+**Data Modeling & Transformation**
+
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Star Schema](https://img.shields.io/badge/Star_Schema-4479A1?style=flat-square)
+![SCD Type 2](https://img.shields.io/badge/SCD_Type_2-4479A1?style=flat-square)
+![Window Functions](https://img.shields.io/badge/Window_Functions-336791?style=flat-square)
 
 **Tools & DevOps**
 
@@ -57,6 +63,7 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 | 🛍️ [Retail Data Analytics](https://github.com/najlae-najdi-akel/Retail-data-analytics) | Analysis of 540K+ online retail transactions: data quality diagnosis, documented cleaning rules, and revenue, product, customer and country analysis with visualizations | Python, Pandas, Matplotlib |
 | 🚗 [InDrive Rides Pipeline](https://github.com/najlae-najdi-akel/indrive-pipeline) | Ride-hailing data pipeline: batch and streaming sources through raw, staging and mart layers, orchestrated with Airflow in Docker | Airflow, PostgreSQL, SQL, Docker |
 | 🌍 [World Bank Data Pipeline](YOUR_GITHUB_REPO_LINK) | Automated ingestion pipeline fetching economic and social indicators from the World Bank API, storing raw data in Cloud Storage and loading it into BigQuery, orchestrated with Airflow on Cloud Composer | Python, Airflow, GCP, Cloud Composer, Cloud Storage, BigQuery |
+| 📊 [InDrive Analytics with dbt](https://github.com/najlae-najdi-akel/Indrive-dbt) | dbt project on ride-hailing data: staging models, a star schema, SCD Type 2 snapshots for driver ratings, an incremental fact table, data quality tests, a custom macro, and a window-function mart for daily driver earnings | dbt, PostgreSQL, SQL, Docker |
 
 *More projects coming as I progress.*
 
