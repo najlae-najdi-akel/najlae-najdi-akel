@@ -38,6 +38,14 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![SCD Type 2](https://img.shields.io/badge/SCD_Type_2-4479A1?style=flat-square)
 ![Window Functions](https://img.shields.io/badge/Window_Functions-336791?style=flat-square)
 
+**Big Data & Distributed Processing**
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=python&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=flat-square)
+![Spark SQL](https://img.shields.io/badge/Spark_SQL-E25A1C?style=flat-square)
+
 **Tools & DevOps**
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -64,6 +72,7 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 | 🚗 [InDrive Rides Pipeline](https://github.com/najlae-najdi-akel/indrive-pipeline) | Ride-hailing data pipeline: batch and streaming sources through raw, staging and mart layers, orchestrated with Airflow in Docker | Airflow, PostgreSQL, SQL, Docker |
 | 🌍 [World Bank Data Pipeline](YOUR_GITHUB_REPO_LINK) | Automated ingestion pipeline fetching economic and social indicators from the World Bank API, storing raw data in Cloud Storage and loading it into BigQuery, orchestrated with Airflow on Cloud Composer | Python, Airflow, GCP, Cloud Composer, Cloud Storage, BigQuery |
 | 📊 [InDrive Analytics with dbt](https://github.com/najlae-najdi-akel/Indrive-dbt) | dbt project on ride-hailing data: staging models, a star schema, SCD Type 2 snapshots for driver ratings, an incremental fact table, data quality tests, a custom macro, and a window-function mart for daily driver earnings | dbt, PostgreSQL, SQL, Docker |
+| ⚡ [InDrive Rides at Scale with Spark](https://github.com/najlae-najdi-akel/indrive_spark) | PySpark project on 2M ride-hailing records with deliberately skewed data: partitioning, lazy evaluation, narrow vs wide transformations, shuffle vs broadcast joins (1.04s vs 0.60s), skew diagnosis and salting, Delta Lake MERGE with time travel, and window functions for running totals and daily driver rankings | PySpark, Databricks, Delta Lake, Spark SQL |
 
 *More projects coming as I progress.*
 
