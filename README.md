@@ -37,6 +37,8 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![Star Schema](https://img.shields.io/badge/Star_Schema-4479A1?style=flat-square)
 ![SCD Type 2](https://img.shields.io/badge/SCD_Type_2-4479A1?style=flat-square)
 ![Window Functions](https://img.shields.io/badge/Window_Functions-336791?style=flat-square)
+![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-10B981?style=flat-square)
+![sqlglot](https://img.shields.io/badge/sqlglot-0F172A?style=flat-square)
 
 **Big Data & Distributed Processing**
 
@@ -45,6 +47,14 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=flat-square)
 ![Spark SQL](https://img.shields.io/badge/Spark_SQL-E25A1C?style=flat-square)
+
+**AI Agents, APIs & Visualization**
+
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 **Tools & DevOps**
 
@@ -67,6 +77,7 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| 🌐 [Morocco Exports Intelligence](https://github.com/datamarocbootcamps/DataMarocBootcamps-Ressources-NOV1/tree/main/Capstone_Project/livrables/Morocco_Exports_Intelligence_Najlae) | End-to-end export opportunity intelligence platform: BigQuery Medallion/Gold analytical views, `sqlglot` AST validation, dry-run byte guardrails, audit logging, a Google ADK + Gemini multi-agent orchestrator, and a FastAPI + Chart.js web interface with `pytest` coverage | BigQuery, Google ADK, Gemini, FastAPI, Chart.js, sqlglot, pytest, Docker |
 | 📦 [BIM Sales & Returns Pipeline](https://github.com/najlae-najdi-akel/BIM-Sales-Pipeline) | Automated pipelines processing daily CSV files from 3 branches: validation, auto-fix of malformed headers, aggregation, archiving, logging, and a web viewer for the report | Bash, sed, awk, Docker, nginx |
 | 🛍️ [Retail Data Analytics](https://github.com/najlae-najdi-akel/Retail-data-analytics) | Analysis of 540K+ online retail transactions: data quality diagnosis, documented cleaning rules, and revenue, product, customer and country analysis with visualizations | Python, Pandas, Matplotlib |
 | 🚗 [InDrive Rides Pipeline](https://github.com/najlae-najdi-akel/indrive-pipeline) | Ride-hailing data pipeline: batch and streaming sources through raw, staging and mart layers, orchestrated with Airflow in Docker | Airflow, PostgreSQL, SQL, Docker |
