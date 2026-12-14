@@ -68,8 +68,7 @@ I enjoy turning raw data into reliable, automated pipelines and clear insights.
 ![Cloud Composer](https://img.shields.io/badge/Cloud_Composer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Cloud Storage](https://img.shields.io/badge/Cloud_Storage-AECBFA?style=flat-square&logo=googlecloud&logoColor=black)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
-
-> 📈 This list grows as I learn.
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
 ---
 
